@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login System</title>
+    <link rel="stylesheet" href="task2level4style.css">
+    <script src="task2level4.js" defer></script>
+</head>
+<body>
+    <div class="main">
+<div>
+    <h2 class="box">Register</h2>
+    <input type="text" id="regUser" placeholder="Username">
+    <br><br>
+    <input type="password" id="regPass" placeholder="Password">
+    <br><br>
+    <button onclick="register()">Register</button>
+</div>
+<div>
+    <h2 class="box">Login</h2>
+    <input type="text" id="loginUser" placeholder="Username">
+    <br><br>
+<input type="password" id="loginPass" placeholder="Password">
+    <br><br>
+    <button onclick="login()">Login</button></div>
+<div>
+    <h2 class="box">Secured Page</h2>
+    <button onclick="secured()">Access</button>
+    <button onclick="logout()">Logout</button> 
+    <p id="message"></p>
+</div>
+</div>
+</body>
+</html>
